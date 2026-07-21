@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* ── Design Tokens ─────────────────────────────────────── */
+:root {
+  --cream:      #f5ede0;
+  --cream-lt:   #faf5ef;
+  --navy:       #1a2535;
+  --gold:       #c9963a;
+  --copper:     #c75b2a;
+  --text-body:  #5a4a3c;
+  --nav-h:      72px;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans:    'Montserrat', sans-serif;
+}
+
+/* ── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background-color: var(--cream);
+  color: var(--navy);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 5px; }
+::-webkit-scrollbar-track  { background: var(--cream); }
+::-webkit-scrollbar-thumb  { background: var(--gold); border-radius: 3px; }
+
+/* ── Selection ─────────────────────────────────────────── */
+::selection { background: var(--gold); color: white; }
+
+/* ── Images ────────────────────────────────────────────── */
+img { max-width: 100%; display: block; }
+
+/* ── Links ─────────────────────────────────────────────── */
+a { text-decoration: none; color: inherit; }
